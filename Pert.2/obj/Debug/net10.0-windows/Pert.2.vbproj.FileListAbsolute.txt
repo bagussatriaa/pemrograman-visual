@@ -1,0 +1,17 @@
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\bin\Debug\net10.0-windows\Pert.2.exe
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\bin\Debug\net10.0-windows\Pert.2.deps.json
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\bin\Debug\net10.0-windows\Pert.2.runtimeconfig.json
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\bin\Debug\net10.0-windows\Pert.2.dll
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\bin\Debug\net10.0-windows\Pert.2.pdb
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert._2.Form1.resources
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.vbproj.GenerateResource.cache
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.AssemblyInfoInputs.cache
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.AssemblyInfo.vb
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.vbproj.CoreCompileInputs.cache
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.sourcelink.json
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.dll
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\refint\Pert.2.dll
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.pdb
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\Pert.2.genruntimeconfig.cache
+D:\Sem-V\pemrograman-visual\github\pemrograman-visual\pertemuan2\Pert.2\Pert.2\obj\Debug\net10.0-windows\ref\Pert.2.dll
